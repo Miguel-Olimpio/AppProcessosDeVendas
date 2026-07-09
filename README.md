@@ -22,7 +22,7 @@ O principal arquivo de consulta é:
 data/csvFinal.csv
 ```
 
-Esse arquivo é gerado pelo projeto **TratamentoDeEmpresas**, que trata as bases públicas de CNPJ antes de serem usadas aqui.
+Esse arquivo é gerado pelo projeto [TratamentoDeEmpresas](https://github.com/Miguel-Olimpio/TratamentoDeEmpresas), que trata as bases públicas de CNPJ antes de serem usadas aqui.
 
 ## FUNCIONALIDADES
 
@@ -56,7 +56,7 @@ Depois, coloque o arquivo em:
 data/csvFinal.csv
 ```
 
-![imageProcessos1](https://github.com/Miguel-Olimpio/AppProcessosDeVendas/assets/107503116/imageProcessos1)
+![imageProcessos1](https://github.com/user-attachments/assets/e2189774-0083-466c-a442-0ef958f1c987)
 
 ### 2. Localize empresas
 
@@ -64,13 +64,13 @@ Na aba **Localizar Empresas**, aplique filtros por CNAE, CEP, município, nome, 
 
 O app lê a base em blocos para lidar melhor com arquivos grandes.
 
-![imageProcessos2](https://github.com/Miguel-Olimpio/AppProcessosDeVendas/assets/107503116/imageProcessos2)
+![imageProcessos2](https://github.com/user-attachments/assets/cb6e4afa-18c3-4b3f-a31f-7eed82a7f609)
 
 ### 3. Abra os detalhes da empresa
 
 Ao selecionar uma empresa, o usuário pode visualizar os dados disponíveis e iniciar um processo de venda.
 
-![imageProcessos3](https://github.com/Miguel-Olimpio/AppProcessosDeVendas/assets/107503116/imageProcessos3)
+![imageProcessos3](https://github.com/user-attachments/assets/4c25a204-9640-4ed5-921a-713e7bef3488)
 
 ### 4. Execute processos de venda
 
@@ -78,15 +78,23 @@ O app permite criar roteiros comerciais com perguntas, respostas e caminhos dife
 
 Durante a execução, é possível cadastrar ou atualizar o contato da empresa.
 
-![imageProcessos4](https://github.com/Miguel-Olimpio/AppProcessosDeVendas/assets/107503116/imageProcessos4)
+![imageProcessos4](https://github.com/user-attachments/assets/92e350c0-edec-40b2-95dd-59a4c0078b3e)
 
-### 5. Acompanhe contatos e status
+### 5. Crie seus próprios processos de venda
+
+O administrador pode criar processos de venda personalizados, cadastrando falas, perguntas, respostas e próximos passos.
+
+Esse recurso permite adaptar o roteiro comercial ao tipo de serviço, perfil do cliente ou etapa da prospecção.
+
+![imageProcessos6](https://github.com/user-attachments/assets/78cf0d34-fc47-4f8e-a9d3-9944ad44691a)
+
+### 6. Acompanhe contatos e status
 
 Empresas cadastradas, convertidas, negativas e contatos para refazer ficam organizados em telas próprias.
 
 As listagens usam status visual para facilitar o acompanhamento.
 
-![imageProcessos5](https://github.com/Miguel-Olimpio/AppProcessosDeVendas/assets/107503116/imageProcessos5)
+![imageProcessos5](https://github.com/user-attachments/assets/694a6753-406b-4b2d-a081-2f809c1b9452)
 
 ## BANCO DE DADOS LOCAL
 
