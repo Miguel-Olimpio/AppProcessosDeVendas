@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Build / empacotamento
+build/
+dist/
+*.spec.bak
+
+# Dados locais e bases grandes
+data/
+backups/
+logs/
+pdfs/
+*.csv
+*.xlsx
+*.xls
+*.zip
+
+# Sistema operacional / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
